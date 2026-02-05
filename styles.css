@@ -1,0 +1,440 @@
+/* Universal */
+body {
+    /* background-color: #5B242A;*/
+    background-color: #E4DACF;
+    margin: 0;
+}
+h1 {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+h2 {
+  font-family: "Libre Baskerville", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+p, ul { 
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+/* Main Page */
+/* navigation */
+
+.logo-main {
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    margin-left: 1em;
+    font-size: 2em;
+
+}
+.mainnavbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #5B242A;
+
+}
+.mainnavbar ul li {
+    float: left;
+}
+.mainnavbar ul li a {
+    font-size: 1.2em;
+    text-align: center;
+    padding: .5em;
+    margin-left: 1em;
+    text-decoration: none;
+    background-color: #5B242A;
+    color: white;
+    font-style: italic;
+}
+.mainnavbar ul li a:hover {
+    text-decoration: underline;
+}
+/* hero */
+.box {
+    margin: -4em 0 0 0;
+    background-color: #5B242A;
+    padding-bottom: 1em;
+    padding-top: 1em;
+    
+}
+.herobox {
+    background-color: #5B242A;
+    color: white;
+    text-align: center;
+    padding: 5em 5em .5em .5em;
+    border-style: solid;
+    border-color: white;
+    border-width: 1px;
+    margin: 4em;
+}
+.herotext {
+    line-height: .5em;
+}
+.herotext p {
+    justify-content: flex-start;
+    text-align: start;
+    padding: 0;
+}
+.herobox .herotext .herobar {
+    background-color: white;
+    color: white;
+    height: 1px;
+    width: 100%;
+    justify-content: flex-end;
+}
+/* projects */
+
+.logo-sub {
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    margin-left: 1em;
+    font-size: 2em;}
+
+.projectgrid img {
+    max-width: 50%;
+}
+.container {
+    background-color: #E4DACF;
+    display: grid;
+    grid-template-columns: repeat(3, 2fr);
+    padding-top: 3em;
+    margin: 0 3em 0 3em;
+    justify-content: center;
+    text-align: center;
+    color: #061627;
+}
+/* about me */
+.about1 img {
+    max-width: 100%;
+}
+.container2 {
+    display: grid;
+    margin: 3em;
+    padding: 4em;
+    grid-template-columns: 20em auto auto auto;
+    grid-template-rows: auto auto auto auto;
+    grid-column-gap: 2em;
+    
+}
+.about1 {
+    grid-column: 1/ 2;
+    color: #061627;
+}
+.about2 {
+    grid-column: 2/ 5;
+    color: #061627;
+}
+.aboutbar {
+    height: 1px;
+    background-color: #5B242A;
+    width: 50%;
+}
+.resumebutton {
+    background-color: #5B242A;
+    color: white;
+    padding: .6em;
+    text-decoration: none;
+    border-radius: 10px;
+}
+.resumebutton:hover {
+    text-decoration: underline;
+}
+
+/*Contact*/
+.contact {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    margin: 3em;
+    color: #061627;
+}
+.contactlinks li {
+    list-style: none;
+    color: #061627;
+}
+.contactlinks a {
+    text-decoration: underline;
+    color: #061627;
+}
+
+/*footer*/
+.mainfooter {
+    background-color: #5B242A;
+    color: white;
+    padding: 2em;
+}
+.mainfooter a {
+    text-decoration: underline;
+    color: white;
+}
+
+
+
+
+/* Zine of resistance */
+/* NAV */
+.subnavbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #061627;
+
+}
+.subnavbar ul li {
+    float: left;
+}
+.subnavbar ul li a {
+    font-size: 1.2em;
+    text-align: center;
+    padding: .5em;
+    margin-left: 1em;
+    text-decoration: none;
+    background-color: #061627;
+    color: white;
+    font-style: italic;
+}
+.subnavbar ul li a:hover {
+    text-decoration: underline;
+}
+ h2 {
+    margin: 3em;
+ }
+
+/* Proccess grids*/
+.photogrid {
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   gap: 1em;
+   justify-items: center;
+   margin-bottom: 1em;
+
+
+}
+.photogrid img {
+    width: 50%;
+}
+
+
+
+
+/* description */
+.projectbar {
+    border-top: solid 1px #061627;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    padding: 5em 1em;
+    gap: 3em;
+    margin: 0 10%;
+}
+.projectdescription {
+ grid-column: 1/span 9;
+}
+.star {
+    grid-column: 10/span 3;
+}
+
+/* Footer */
+.subfooter {
+    background-color: #061627;
+    color: white;
+    padding: 2em;
+}
+.subfooter a {
+    text-decoration: underline;
+    color: white;
+}
+
+
+.bigphoto-hashtag {
+    grid-column: 1/ 3
+}
+.processimg-hashtag {
+    width: 100%;
+}
+
+
+
+.processimg-web {
+    max-width: 60%;
+}
+.photogrid-web {
+    margin: 3em;
+} 
+
+
+/* Ipad media queries */
+@media screen and (max-width: 1024px) {
+    .logo-main {
+        font-size: 3em;
+    }
+    .mainnavbar ul {
+        display: flex;
+        flex-direction: column;
+        list-style: none;
+        gap: 1rem;
+    }
+    .mainnavbar ul li {
+        width: 100%;
+    }
+    .mainnavbar ul li a {
+        display: flex;
+        font-size: 1.2em; 
+    }
+
+
+
+
+    h1 {
+        font-size: 3em;
+    }
+
+
+
+
+
+    .herotext {
+        font-size: 1em;
+        line-height: 2.7em;
+        text-align: center;
+    }
+
+    p {
+        font-size: 1.7em;
+    }
+    .herotext h2 {
+        font-size: 2.5em;
+        justify-items: center;
+    }
+    
+    
+    
+
+    .container {
+        display: flex;
+        flex-direction: column;
+    }
+    .container2 {
+        display: flex;
+        flex-direction: column-reverse;
+        padding: 2em;
+    }
+    .resumebutton {
+        font-size: 1.5em;
+    }
+    .container2 img {
+        margin-top: 2.4em;
+    }
+    .container2 h2 {
+        font-size: 3em;
+    }
+
+
+
+    .contact {
+        display: flex;
+        flex-direction: column;
+    }
+    .contact h2 {
+        font-size: 3em;
+    }
+    .contact ul li {
+        font-size: 1.7em;
+    }
+    .contact img {
+        max-width: 30%;
+        align-self: flex-end;
+    }
+
+
+
+    .logo-sub {
+        font-size: 3em;
+    }
+    .subnavbar ul {
+        display: flex;
+        flex-direction: column;
+        list-style: none;
+        gap: 1rem;
+    }
+    .subnavbar ul li {
+        width: 100%;
+    }
+    .subnavbar ul li a {
+        display: flex;
+        font-size: 1.2em; 
+    }
+
+
+    h2 {
+        font-size: 3em;
+    }
+
+
+    .photogrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* phone media queries */
+@media screen and (max-width: 480px) {
+    
+    p {
+        font-size: 1.3em;
+    }
+
+    .herotext h2 {
+        font-size: 1.7em;
+        justify-items: center;
+    }
+
+
+    .container {
+        margin: 0;
+    }
+    .container2 {
+        padding: 0;
+    }
+    h2 {
+        margin: .5em;
+        font-size: 1.7em;
+    }
+
+
+    .projectbar {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+    }
+    .projectdescription {
+        grid-column: 1/ span 1;
+    }
+    .star {
+        grid-row: 2 /span 2;
+        grid-column: 1/ span 1;
+    }
+
+    .contact h2 {
+        font-size: 2em;
+    }
+    .contact ul li {
+        font-size: 1em;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    
+}
